@@ -23,3 +23,6 @@
 - [Backtest before verbal risk claims](feedback_backtest_before_verbal_risk_claims.md) — in seoju stock project, don't voice unbacked risk/caution commentary that contradicts the tool's own ranking
 - [webtoon shortcut](feedback_webtoon_shortcut.md) — typing "webtoon" (HOME PC) = /mnt/c/project/webtoon; memory kept in SEPARATE repo claude_info_webtoon, see file for path
 - [Daytrading pivot](project_daytrading_pivot.md) — CLOSED 2026-07-14: swing→단타 pivot then both shut down (no trustworthy edge found); don't resume unless user reopens it
+- [Career pivot at 45](project_career_pivot_45.md) — started 07-17: company retirement age 55 but doubts company lasts that long; direction undecided, 10yr runway framing
+- [JOBS shortcut](feedback_jobs_shortcut.md) — typing "JOBS" = resume joint research on earning money until age 70 (25yrs); read career_pivot + ciso career facts first
+- [ciso shortcut pointer](feedback_ciso_shortcut_pointer.md) — "ciso" memory is in separate repo claude_info_ciso, clone to /root/.claude/ciso-memory on home PC
